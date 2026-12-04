@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El auge de la ultraderecha y la primacía del eje tecnológico</title>
+      <description>Rebelión · Conocimiento Libre — https://rebelion.org/el-auge-de-la-ultraderecha-y-la-primacia-del-eje-tecnologico/</description>
+      <link>https://rebelion.org/el-auge-de-la-ultraderecha-y-la-primacia-del-eje-tecnologico/</link>
+      <guid isPermaLink="false">30106fb1fbd4e79c</guid>
+      <pubDate>Fri, 04 Dec 2026 20:50:58 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/30106fb1fbd4e79c.mp3" length="4962528" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Yo frente a la vida que diseño y la vida que comprometo</title>
       <description>Rebelión · Conocimiento Libre — https://rebelion.org/yo-frente-a-la-vida-que-diseno-y-la-vida-que-comprometo/</description>
       <link>https://rebelion.org/yo-frente-a-la-vida-que-diseno-y-la-vida-que-comprometo/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">0a7fed553b755a7b</guid>
       <pubDate>Fri, 23 Oct 2026 17:06:17 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/0a7fed553b755a7b.mp3" length="2616624" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Las granjas de Goebbels «bots»</title>
-      <description>Conocimiento Libre – Rebelion — https://rebelion.org/las-granjas-de-goebbels-bots/</description>
-      <link>https://rebelion.org/las-granjas-de-goebbels-bots/</link>
-      <guid isPermaLink="false">d51808e619731097</guid>
-      <pubDate>Fri, 28 Aug 2026 22:19:47 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/d51808e619731097.mp3" length="4658544" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
