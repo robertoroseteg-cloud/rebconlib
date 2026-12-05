@@ -1,5 +1,23 @@
 [
   {
+    "id": "72a1278e2deaab96",
+    "titulo": "«Amazon, Microsoft y Google manipulan el discurso para hacer creer que la innovación pasa por cambiar todo el tiempo»",
+    "fuente": "Rebelión · Conocimiento Libre",
+    "enlace": "https://rebelion.org/amazon-microsoft-y-google-manipulan-el-discurso-para-hacer-creer-que-la-innovacion-pasa-por-cambiar-todo-el-tiempo/",
+    "archivo": "72a1278e2deaab96.mp3",
+    "bytes": 7683264,
+    "timestamp": 1796502802
+  },
+  {
+    "id": "6c15c67fea1c9dfb",
+    "titulo": "Alex Karp, el filósofo del complejo militar-industrial estadounidense",
+    "fuente": "Rebelión · Conocimiento Libre",
+    "enlace": "https://rebelion.org/alex-karp-el-filosofo-del-complejo-militar-industrial-estadounidense/",
+    "archivo": "6c15c67fea1c9dfb.mp3",
+    "bytes": 5930352,
+    "timestamp": 1796502616
+  },
+  {
     "id": "30106fb1fbd4e79c",
     "titulo": "El auge de la ultraderecha y la primacía del eje tecnológico",
     "fuente": "Rebelión · Conocimiento Libre",
@@ -160,23 +178,5 @@
     "archivo": "ce599ffc752f97f2.mp3",
     "bytes": 13675392,
     "timestamp": 1793298701
-  },
-  {
-    "id": "782bdc02865f4dd2",
-    "titulo": "La inteligencia artificial y los límites del capitalismo",
-    "fuente": "Rebelión · Conocimiento Libre",
-    "enlace": "https://rebelion.org/la-inteligencia-artificial-y-los-limites-del-capitalismo/",
-    "archivo": "782bdc02865f4dd2.mp3",
-    "bytes": 2626128,
-    "timestamp": 1793211666
-  },
-  {
-    "id": "0a7fed553b755a7b",
-    "titulo": "Las cuentas no salen: yo frente a la gran apuesta de Tecnoccidente",
-    "fuente": "Conocimiento Libre – Rebelion",
-    "enlace": "https://rebelion.org/las-cuentas-no-salen-yo-frente-a-la-gran-apuesta-de-tecnoccidente/",
-    "archivo": "0a7fed553b755a7b.mp3",
-    "bytes": 2616624,
-    "timestamp": 1792775177
   }
 ]
