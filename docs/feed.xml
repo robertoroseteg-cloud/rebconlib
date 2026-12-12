@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Manual para replicarme</title>
+      <description>Rebelión · Conocimiento Libre — https://rebelion.org/manual-para-replicarme/</description>
+      <link>https://rebelion.org/manual-para-replicarme/</link>
+      <guid isPermaLink="false">c24d5ecbe47fb5be</guid>
+      <pubDate>Sat, 12 Dec 2026 05:55:17 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/c24d5ecbe47fb5be.mp3" length="5404752" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Controversia criptográfica</title>
+      <description>Rebelión · Conocimiento Libre — https://rebelion.org/controversia-criptografica/</description>
+      <link>https://rebelion.org/controversia-criptografica/</link>
+      <guid isPermaLink="false">7da59b9fcabce9c1</guid>
+      <pubDate>Sat, 12 Dec 2026 05:52:31 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/7da59b9fcabce9c1.mp3" length="1680336" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>«Amazon, Microsoft y Google manipulan el discurso para hacer creer que la innovación pasa por cambiar todo el tiempo»</title>
       <description>Rebelión · Conocimiento Libre — https://rebelion.org/amazon-microsoft-y-google-manipulan-el-discurso-para-hacer-creer-que-la-innovacion-pasa-por-cambiar-todo-el-tiempo/</description>
       <link>https://rebelion.org/amazon-microsoft-y-google-manipulan-el-discurso-para-hacer-creer-que-la-innovacion-pasa-por-cambiar-todo-el-tiempo/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">f5c8f03ad7cd9340</guid>
       <pubDate>Fri, 30 Oct 2026 18:02:49 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/f5c8f03ad7cd9340.mp3" length="5360400" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Eco-consistencia</title>
-      <description>Rebelión · Conocimiento Libre — https://rebelion.org/eco-consistencia/</description>
-      <link>https://rebelion.org/eco-consistencia/</link>
-      <guid isPermaLink="false">e213fe21ed343556</guid>
-      <pubDate>Fri, 30 Oct 2026 18:01:15 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/e213fe21ed343556.mp3" length="4581936" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Contrasentidos del tecnofeudalismo</title>
-      <description>Rebelión · Conocimiento Libre — https://rebelion.org/contrasentidos-del-tecno-feudalismo/</description>
-      <link>https://rebelion.org/contrasentidos-del-tecno-feudalismo/</link>
-      <guid isPermaLink="false">ce599ffc752f97f2</guid>
-      <pubDate>Thu, 29 Oct 2026 18:31:41 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/ce599ffc752f97f2.mp3" length="13675392" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
