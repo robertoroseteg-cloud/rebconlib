@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Te lo pidieron todo: yo frente a la identidad reconstruida</title>
+      <description>Rebelión · Conocimiento Libre — https://rebelion.org/te-lo-pidieron-todo-yo-frente-a-la-identidad-reconstruida/</description>
+      <link>https://rebelion.org/te-lo-pidieron-todo-yo-frente-a-la-identidad-reconstruida/</link>
+      <guid isPermaLink="false">903d21e4a18c3530</guid>
+      <pubDate>Sat, 19 Dec 2026 17:04:46 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/903d21e4a18c3530.mp3" length="3200256" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Descartes frente al algoritmo</title>
+      <description>Rebelión · Conocimiento Libre — https://rebelion.org/descartes-frente-al-algoritmo/</description>
+      <link>https://rebelion.org/descartes-frente-al-algoritmo/</link>
+      <guid isPermaLink="false">a7a6122c60f0a567</guid>
+      <pubDate>Sat, 19 Dec 2026 17:03:02 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/a7a6122c60f0a567.mp3" length="2096640" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Manual para replicarme</title>
       <description>Rebelión · Conocimiento Libre — https://rebelion.org/manual-para-replicarme/</description>
       <link>https://rebelion.org/manual-para-replicarme/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">69418934a9a2d023</guid>
       <pubDate>Mon, 02 Nov 2026 21:42:54 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/69418934a9a2d023.mp3" length="3540960" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Tres equívocos sobre el capitalismo</title>
-      <description>Rebelión · Conocimiento Libre — https://rebelion.org/tres-equivocos-sobre-el-capitalismo/</description>
-      <link>https://rebelion.org/tres-equivocos-sobre-el-capitalismo/</link>
-      <guid isPermaLink="false">67edb4a894bccc5c</guid>
-      <pubDate>Sat, 31 Oct 2026 17:16:46 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/67edb4a894bccc5c.mp3" length="8665632" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El territorio de la inteligencia artificial</title>
-      <description>Rebelión · Conocimiento Libre — https://rebelion.org/el-territorio-de-la-inteligencia-artificial/</description>
-      <link>https://rebelion.org/el-territorio-de-la-inteligencia-artificial/</link>
-      <guid isPermaLink="false">f5c8f03ad7cd9340</guid>
-      <pubDate>Fri, 30 Oct 2026 18:02:49 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/f5c8f03ad7cd9340.mp3" length="5360400" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
