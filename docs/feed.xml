@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Inteligencia artificial, impotencia colectiva</title>
+      <description>Rebelión · Conocimiento Libre — https://rebelion.org/inteligencia-artificial-impotencia-colectiva/</description>
+      <link>https://rebelion.org/inteligencia-artificial-impotencia-colectiva/</link>
+      <guid isPermaLink="false">23bc3e9e9bb400f9</guid>
+      <pubDate>Sat, 26 Dec 2026 17:41:35 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/23bc3e9e9bb400f9.mp3" length="7040448" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Te lo pidieron todo: yo frente a la identidad reconstruida</title>
       <description>Rebelión · Conocimiento Libre — https://rebelion.org/te-lo-pidieron-todo-yo-frente-a-la-identidad-reconstruida/</description>
       <link>https://rebelion.org/te-lo-pidieron-todo-yo-frente-a-la-identidad-reconstruida/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">fb7d80098bfef3b4</guid>
       <pubDate>Fri, 06 Nov 2026 19:24:31 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/fb7d80098bfef3b4.mp3" length="2884464" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Cuando la inteligencia aniquila</title>
-      <description>Rebelión · Conocimiento Libre — https://rebelion.org/cuando-la-inteligencia-aniquila/</description>
-      <link>https://rebelion.org/cuando-la-inteligencia-aniquila/</link>
-      <guid isPermaLink="false">69418934a9a2d023</guid>
-      <pubDate>Mon, 02 Nov 2026 21:42:54 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebconlib/episodios/69418934a9a2d023.mp3" length="3540960" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
